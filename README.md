@@ -7,6 +7,7 @@ A Flutter app that connects patients who need blood with nearby donors. Patients
 - Register and login as a patient or donor
 - Search donors by blood group and city
 - Send blood requests, including emergency requests
+- Patient can call the donor after the request is accepted
 - Donors can accept or decline requests
 - Donor availability on/off
 - Admin dashboard with total donors, available donors and requests
@@ -20,15 +21,15 @@ A Flutter app that connects patients who need blood with nearby donors. Patients
 
 ### Patient
 
-<img src="Screenshots/patient_account.jpeg" width="220"> <img src="Screenshots/patient_search_donor.jpeg" width="220"> <img src="Screenshots/patient_send_request.jpeg" width="220">
+<img src="Screenshots/patient_account.jpeg" width="220"> <img src="Screenshots/patient_account_search_donor.jpeg" width="220"> <img src="Screenshots/patient_send_request.jpeg" width="220"> <img src="Screenshots/patient_account_my_request.jpeg" width="220">
 
 ### Donor
 
-<img src="Screenshots/donor_account.jpeg" width="220"> <img src="Screenshots/donor_dashboard.jpeg" width="220">
+<img src="Screenshots/donor_account.jpeg" width="220">
 
 ### Admin
 
-<img src="Screenshots/admin_account.jpeg" width="220"> <img src="Screenshots/admin_dashboard.jpeg" width="220"> <img src="Screenshots/admin_manage_donors.jpeg" width="220">
+<img src="Screenshots/admin_account.jpeg" width="220"> <img src="Screenshots/admin_manage_donor.jpeg" width="220">
 
 ## Built With
 
