@@ -12,6 +12,8 @@ A Flutter app that connects patients who need blood with nearby donors. Patients
 - Donor availability on/off
 - Admin dashboard with total donors, available donors and requests
 - Admin can manage and remove donors
+- All patient, donor and request data is saved in an SQLite database
+- New users and donors are saved in the database automatically when they register
 
 ## Screenshots
 
@@ -35,3 +37,9 @@ A Flutter app that connects patients who need blood with nearby donors. Patients
 
 - Flutter
 - Dart
+- SQLite (sqflite)
+
+## How to Run
+
+- flutter pub get
+- flutter run
